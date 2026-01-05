@@ -1,0 +1,3 @@
+module QUARTO_PROJETO
+
+go 1.25.5
